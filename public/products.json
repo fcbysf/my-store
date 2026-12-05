@@ -1,5 +1,39 @@
 [
   {
+    "slug": "cortains",
+    "name": "Crochet Curtains with Flowers and Roses — PDF English + Spanish",
+    "shortName": "Crochet Flower Curtains",
+    "displayTitle": "Crochet Curtains with Flowers and Roses — English + Spanish",
+    "subtitle": "Two window curtain styles",
+    "category": "Home decor",
+    "price": 3.5,
+    "languages": ["English", "Spanish"],
+    "image": "/images/patterns/crochet-curtains.webp",
+    "imageAlt": "Crochet curtains with flowers, leaves and roses",
+    "description": "Choose between two crochet curtains for your window. One combines flat eight-petal flowers, green leaves and small round motifs. The other features roses assembled petal by petal with clusters of three hanging bells.",
+    "includes": [
+      "23-page PDF in English and Spanish with instructions, photos and diagrams",
+      "Two rose styles and a curtain assembly guide",
+      "Materials list for fine acrylic yarn and a 2.5 mm hook",
+      "Instructions to adapt the curtain length to your window"
+    ],
+    "es": {
+      "shortName": "Cortinas de flores a crochet",
+      "displayTitle": "Cortinas de crochet con flores y rosas — Inglés + Español",
+      "subtitle": "Dos estilos para tu ventana",
+      "category": "Decoración del hogar",
+      "imageAlt": "Cortinas de crochet con flores, hojas y rosas",
+      "description": "Elige entre dos cortinas a crochet para tu ventana. Una combina flores planas de ocho pétalos, hojas verdes y pequeños motivos redondos. La otra lleva rosas montadas pétalo a pétalo y ramitos de tres campanillas colgantes.",
+      "includes": [
+        "PDF de 23 páginas en español e inglés con instrucciones, fotos y esquemas",
+        "Dos estilos de rosa y una guía para montar la cortina",
+        "Lista de materiales para hilo acrílico fino y ganchillo de 2,5 mm",
+        "Instrucciones para adaptar el largo de la cortina a tu ventana"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/cortains"
+  },
+  {
     "slug": "trees",
     "name": "Christmas Tree Ornament & Garland Crochet Pattern PDF (English + Spanish)",
     "shortName": "Christmas Tree Ornaments",
