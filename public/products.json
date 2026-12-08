@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2angels",
+    "name": "Christmas Angel Crochet PDF Pattern — Mini Amigurumi Ornament English + Spanish",
+    "shortName": "Christmas Angel",
+    "displayTitle": "Christmas Angel Crochet PDF Pattern — English + Spanish",
+    "subtitle": "Mini amigurumi ornament",
+    "category": "Christmas decorations",
+    "price": 2.5,
+    "languages": ["English", "Spanish"],
+    "image": "/images/patterns/two-angels.webp",
+    "imageAlt": "Mini crochet Christmas angel with white wings and a golden halo",
+    "description": "Create an adorable Christmas Angel with this beginner-friendly crochet PDF pattern. It features delicate white wings, a golden halo, tiny praying hands and a flared dress, perfect for Christmas decorations, handmade gifts and festive ornaments.",
+    "includes": [
+      "4-page digital PDF pattern",
+      "Step-by-step instructions in English and Spanish",
+      "Detailed instructional photos, materials and abbreviations",
+      "Head, dress, wings, halo and tiny hands instructions",
+      "Assembly guide and pastel color options"
+    ],
+    "es": {
+      "shortName": "Ángel de Navidad",
+      "displayTitle": "Patrón PDF de Ángel de Navidad — Inglés + Español",
+      "subtitle": "Mini adorno amigurumi",
+      "category": "Decoración navideña",
+      "imageAlt": "Mini ángel de Navidad de crochet con alas blancas y aureola dorada",
+      "description": "Crea tu propio Ángel de Navidad con este patrón de crochet ideal para principiantes. Incluye alas blancas, aureola dorada, pequeñas manos en posición de oración y un vestido acampanado, perfecto para decoraciones navideñas y regalos hechos a mano.",
+      "includes": [
+        "Patrón digital PDF de 4 páginas",
+        "Instrucciones paso a paso en inglés y español",
+        "Fotos detalladas, materiales y abreviaturas",
+        "Instrucciones para la cabeza, vestido, alas, aureola y manos",
+        "Guía de montaje y opciones de colores pastel"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/2angels"
+  },
+  {
     "slug": "cortains",
     "name": "Crochet Curtains with Flowers and Roses — PDF English + Spanish",
     "shortName": "Crochet Flower Curtains",
