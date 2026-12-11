@@ -1,5 +1,38 @@
 [
   {
+    "slug": "benny",
+    "featuredOrder": 6,
+    "name": "Santa Hat Crochet Pattern PDF with Ribbed Brim and Pom (English + Spanish)",
+    "shortName": "Santa Hat",
+    "subtitle": "Ribbed brim and crochet pom",
+    "category": "Clothing",
+    "price": 3,
+    "languages": ["English", "Spanish"],
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1797019858041_57d4f19d_7d205791a944a7fa.png",
+    "imageAlt": "Crocheted red Santa hat with a white ribbed brim and pom",
+    "description": "Crochet a Santa hat from its long red tip to the white ribbed brim, then attach a small crocheted pom. The pattern offers two width options of 66 or 72 stitches and uses medium-weight yarn with a 5.5 mm hook.",
+    "includes": [
+      "17-page digital PDF in English and Spanish",
+      "Materials, abbreviations and round-by-round stitch counts",
+      "Photo guide for the magic ring, measuring, ribbing and pom assembly",
+      "Two width options with an 11–12 inch target opening measured flat"
+    ],
+    "es": {
+      "shortName": "Gorro de Papá Noel",
+      "subtitle": "Borde de canalé y pompón tejido",
+      "category": "Ropa",
+      "imageAlt": "Gorro rojo de Papá Noel tejido a crochet con borde blanco de canalé y pompón",
+      "description": "Teje un gorro de Papá Noel desde la punta roja hasta el borde blanco de canalé y añade un pequeño pompón. El patrón ofrece dos anchuras de 66 o 72 puntos y utiliza hilo de grosor medio con ganchillo de 5,5 mm.",
+      "includes": [
+        "PDF digital de 17 páginas en español e inglés",
+        "Materiales, abreviaturas y recuentos de puntos vuelta a vuelta",
+        "Guía fotográfica para el anillo mágico, las medidas, el canalé y el pompón",
+        "Dos opciones de anchura con abertura de 28–30,5 cm medida en plano"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/benny"
+  },
+  {
     "slug": "2angels",
     "name": "Christmas Angel Crochet PDF Pattern — Mini Amigurumi Ornament English + Spanish",
     "shortName": "Christmas Angel",
