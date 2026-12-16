@@ -1,7 +1,63 @@
 [
   {
+    "slug": "angelkeys",
+    "name": "Cute Angel Crochet Keychain Pattern PDF in English and Spanish",
+    "shortName": "Angel Keychains",
+    "displayTitle": "Angel Crochet Keychain Pattern — English + Spanish",
+    "subtitle": "Mini amigurumi angel keychains",
+    "category": "Amigurumi",
+    "price": 3,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/angel-keychains-0-source.webp",
+    "imageAlt": "Five handmade crochet angel keychains with curly brown hair, golden halos and white wings",
+    "featuredImagePosition": "50% 52%",
+    "description": "Create your own adorable Mini Angel Crochet Keychains with this charming amigurumi pattern. Featuring soft cream bodies, beautiful curly brown hair, delicate white wings, golden halos, and peaceful embroidered faces.\n\nCustomize your little angels with colorful ribbons and decorative charms. Perfect for Christmas decorations, handmade gifts, bag charms, and cute keychain accessories.",
+    "includes": [
+      "10-page digital crochet PDF",
+      "English and Spanish instructions",
+      "Step by step crochet instructions",
+      "Helpful reference photos",
+      "Materials and stitch abbreviations",
+      "Head, body, arms, and hands",
+      "Curly hair and embroidered facial details",
+      "Golden halo and angel wings",
+      "Keychain attachment and assembly guide"
+    ],
+    "es": {
+      "shortName": "Llaveros de angelitos",
+      "displayTitle": "Patrón de llaveros de ángel — Inglés + Español",
+      "subtitle": "Llaveros mini amigurumi de ángel",
+      "category": "Amigurumi",
+      "level": "Intermedio",
+      "imageAlt": "Cinco llaveros de ángel a crochet con cabello rizado, aureolas doradas y alas blancas",
+      "description": "Crea tus propios y adorables Llaveros de Angelitos a Crochet con este encantador patrón de amigurumi. Con pequeños cuerpos en color crema, precioso cabello rizado marrón, delicadas alas blancas, aureolas doradas y dulces caritas bordadas.\n\nPersonaliza tus angelitos con lazos de colores y pequeños accesorios decorativos. Perfectos para regalos hechos a mano, decoraciones navideñas, bolsos y llaveros originales.",
+      "includes": [
+        "Patrón digital PDF de 10 páginas",
+        "Instrucciones en inglés y español",
+        "Instrucciones de crochet paso a paso",
+        "Fotografías de referencia",
+        "Materiales y abreviaturas de crochet",
+        "Cabeza, cuerpo, brazos y manos",
+        "Cabello rizado y detalles faciales bordados",
+        "Aureola dorada y alas",
+        "Guía de montaje y colocación del llavero"
+      ]
+    },
+    "gallery": [
+      {
+        "src": "/images/patterns/angel-keychains-1-source.webp",
+        "alt": "A row of handmade crochet angel keychains"
+      },
+      {
+        "src": "/images/patterns/angel-keychains-2-source.png",
+        "alt": "Crochet angel keychain assembly details"
+      }
+    ],
+    "productUrl": "https://crochetmaker.pocketsflow.com/angelkeys"
+  },
+  {
     "slug": "benny",
-    "featuredOrder": 6,
     "name": "Santa Hat Crochet Pattern PDF with Ribbed Brim and Pom (English + Spanish)",
     "shortName": "Santa Hat",
     "subtitle": "Ribbed brim and crochet pom",
@@ -286,7 +342,6 @@
   },
   {
     "slug": "snowspirals",
-    "featuredOrder": 3,
     "name": "Snowman Wind Spinner Crochet Pattern PDF – English + Spanish – Christmas Ornament",
     "category": "Christmas decorations",
     "price": 4.5,
@@ -404,7 +459,7 @@
     "subtitle": "Mary, Joseph & Baby Jesus",
     "imageSrcSet": "/images/patterns/holy-family-0-400.webp 300w, /images/patterns/holy-family-0-800.webp 600w, /images/patterns/holy-family-0-1200.webp 900w",
     "displayTitle": "Nativity Set Crochet Pattern — English + Spanish",
-    "featuredOrder": 1,
+    "featuredOrder": 2,
     "featuredImagePosition": "50% 38%"
   },
   {
@@ -454,7 +509,7 @@
       "imageAlt": "Figuras de belén de crochet alrededor de un establo de madera",
       "displayTitle": "Colección de patrones de belén — Inglés + Español"
     },
-    "featuredOrder": 2,
+    "featuredOrder": 3,
     "shortName": "Nativity Collection",
     "featuredImagePosition": "50% 32%",
     "salesCount": 4,
