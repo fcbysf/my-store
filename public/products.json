@@ -1,5 +1,59 @@
 [
   {
+    "slug": "toiletpaper",
+    "name": "Hanging Toilet Paper Holder Crochet Pattern PDF for 2 or 3 Rolls English + Spanish",
+    "shortName": "Toilet Paper Holder",
+    "displayTitle": "Hanging Toilet Paper Holder Crochet Pattern — English + Spanish",
+    "subtitle": "A hanging holder with two or three baskets",
+    "category": "Home decor",
+    "price": 3.5,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1797632535353_1f18d57e_a69bee92f1ce7a34.png",
+    "imageAlt": "Hanging Toilet Paper Holder Crochet Pattern PDF for 2 or 3 Rolls English + Spanish",
+    "description": "Add a cozy handmade touch to your bathroom with this beautiful crochet toilet paper holder. Featuring textured popcorn stitches and hanging baskets, this design combines practical storage with charming home décor.\n\nCustomize it with your favorite colors and choose between two or three baskets.\n\nFinished size: Approximately 55 × 17 cm\nCrochet hook: 3.5 mm",
+    "includes": [
+      "21-page digital crochet PDF",
+      "Step-by-step instructions",
+      "English and Spanish versions",
+      "Materials and stitch abbreviations",
+      "Helpful diagrams and illustrations",
+      "Popcorn stitch technique",
+      "Assembly and finishing guide",
+      "Interactive round tracker"
+    ],
+    "productUrl": "https://crochetmaker.pocketsflow.com/toiletpaper",
+    "es": {
+      "shortName": "Portarrollos de papel higiénico",
+      "displayTitle": "Patrón de portarrollos colgante a crochet — Inglés + Español",
+      "subtitle": "Un portarrollos colgante con dos o tres cestas",
+      "category": "Decoración del hogar",
+      "level": "Intermedio",
+      "imageAlt": "Patrón de crochet de portarrollos colgante para 2 o 3 rollos",
+      "description": "Dale un toque acogedor y artesanal a tu baño con este precioso portarrollos de papel higiénico a crochet. Su elegante punto palomita y sus cestas colgantes combinan decoración y funcionalidad en una sola pieza.\n\nPersonalízalo con tus colores favoritos y elige entre la versión de dos o tres cestas.\n\nTamaño aproximado: 55 × 17 cm\nGanchillo: 3,5 mm",
+      "includes": [
+        "Patrón digital PDF de 21 páginas",
+        "Instrucciones paso a paso",
+        "Versiones en español e inglés",
+        "Materiales y abreviaturas",
+        "Diagramas e ilustraciones explicativas",
+        "Técnica del punto palomita",
+        "Guía de montaje y acabados",
+        "Seguimiento interactivo de vueltas"
+      ]
+    },
+    "gallery": [
+      {
+        "src": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1797632535353_f3ccdd27_52ea1f637cf28ab3.jpg",
+        "alt": "Crochet toilet paper holder product detail"
+      },
+      {
+        "src": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1797632535354_3da18546_1e020680697d0227.png",
+        "alt": "Crochet toilet paper holder product detail"
+      }
+    ]
+  },
+  {
     "slug": "angelkeys",
     "name": "Cute Angel Crochet Keychain Pattern PDF in English and Spanish",
     "shortName": "Angel Keychains",
