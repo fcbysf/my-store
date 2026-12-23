@@ -1,5 +1,47 @@
 [
   {
+    "slug": "cross",
+    "name": "Crochet Cross Ornament PDF Pattern English + Spanish + Italian",
+    "shortName": "Crochet Cross Ornament",
+    "displayTitle": "Crochet Cross Ornament Pattern",
+    "subtitle": "Delicate shell-stitch religious keepsake",
+    "category": "Home decor",
+    "price": 2.5,
+    "languages": ["English", "Spanish", "Italian"],
+    "level": "Beginner",
+    "image": "/images/patterns/crochet-cross.png",
+    "imageAlt": "Crochet cross ornament with delicate shell stitches and a cream scalloped border",
+    "description": "Create a beautiful crochet cross with delicate shell stitches and an elegant cream scalloped border. Perfect for baptism favors, First Communion gifts, weddings, religious keepsakes and meaningful handmade decorations.",
+    "includes": [
+      "19-page digital crochet PDF",
+      "Step-by-step instructions in English, Spanish and Italian",
+      "Reference photos and helpful diagrams",
+      "Materials and stitch abbreviations",
+      "Center ring and four arm construction",
+      "Decorative edging and finishing guide",
+      "Interactive row tracker"
+    ],
+    "es": {
+      "shortName": "Adorno de cruz a crochet",
+      "displayTitle": "Patron de cruz a crochet",
+      "subtitle": "Recuerdo religioso con puntos de abanico",
+      "category": "Decoracion del hogar",
+      "level": "Principiante",
+      "imageAlt": "Adorno de cruz a crochet con puntos de abanico y borde crema",
+      "description": "Crea una preciosa cruz a crochet con delicados puntos de abanico y un elegante borde festoneado color crema. Ideal para bautizos, primeras comuniones, bodas, regalos religiosos y decoraciones hechas a mano.",
+      "includes": [
+        "PDF digital de 19 paginas",
+        "Instrucciones paso a paso en espanol, ingles e italiano",
+        "Fotos de referencia y diagramas",
+        "Materiales y abreviaturas",
+        "Elaboracion del centro y los cuatro brazos",
+        "Guia de bordes y acabados",
+        "Contador de filas interactivo"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/cross"
+  },
+  {
     "slug": "3scarfs",
     "name": "3 Easy Crochet Scarf Patterns for Beginners PDF Bundle",
     "shortName": "3 Crochet Scarf Patterns",
