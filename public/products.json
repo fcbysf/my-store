@@ -1,5 +1,43 @@
 [
   {
+    "slug": "3scarfs",
+    "name": "3 Easy Crochet Scarf Patterns for Beginners PDF Bundle",
+    "shortName": "3 Crochet Scarf Patterns",
+    "displayTitle": "3 Easy Crochet Scarf Patterns PDF Bundle",
+    "subtitle": "Rosa, Nieve and Aurora scarf designs",
+    "category": "Clothing",
+    "price": 3.99,
+    "languages": ["English", "Spanish", "Italian"],
+    "level": "Beginner",
+    "image": "/images/patterns/three-scarfs.png",
+    "imageAlt": "Three easy crochet scarf patterns featuring Rosa, Nieve and Aurora designs",
+    "description": "Crochet three scarves with a different texture in each design. Rosa features simple horizontal ribbing, Nieve combines chunky yarn with crossed stitches, and Aurora uses a cream-to-golden-yellow gradient. Each pattern is easy to follow and can be made as a handmade winter gift.",
+    "includes": [
+      "3 separate digital crochet PDF patterns",
+      "51 pages total",
+      "Step-by-step instructions in English, Spanish and Italian",
+      "Photos, materials and stitch abbreviations",
+      "Interactive row tracker"
+    ],
+    "es": {
+      "shortName": "3 patrones de bufandas a crochet",
+      "displayTitle": "Coleccion de 3 patrones faciles de bufandas",
+      "subtitle": "Disenos Rosa, Nieve y Aurora",
+      "category": "Ropa",
+      "level": "Principiante",
+      "imageAlt": "Tres patrones faciles de bufandas a crochet: Rosa, Nieve y Aurora",
+      "description": "Teje tres bufandas con una textura diferente en cada diseno. Rosa lleva canalé horizontal, Nieve combina hilo grueso con puntos cruzados y Aurora crea un degradado de crema a amarillo dorado. Son proyectos faciles para el invierno y para regalar.",
+      "includes": [
+        "3 patrones digitales en PDF",
+        "51 paginas en total",
+        "Instrucciones paso a paso en espanol, ingles e italiano",
+        "Fotos, materiales y abreviaturas",
+        "Contador de filas interactivo"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/3scarfs"
+  },
+  {
     "slug": "toiletpaper",
     "name": "Hanging Toilet Paper Holder Crochet Pattern PDF for 2 or 3 Rolls English + Spanish",
     "shortName": "Toilet Paper Holder",
