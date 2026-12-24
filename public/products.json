@@ -1,5 +1,42 @@
 [
   {
+    "slug": "top",
+    "featuredOrder": 7,
+    "name": "Brisa Striped Crochet Sweater Pattern PDF with Wide Sleeves ES EN IT",
+    "shortName": "Brisa Striped Sweater",
+    "displayTitle": "Brisa Striped Crochet Sweater Pattern",
+    "subtitle": "Wide sleeves and boat neckline",
+    "category": "Clothing",
+    "price": 3.5,
+    "languages": ["English", "Spanish", "Italian"],
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1798144998684_aacd3556_0d03f3e99d39fb65.png",
+    "imageAlt": "Sky blue and cream striped crochet sweater with wide sleeves and boat neckline",
+    "description": "Make the Brisa crochet sweater with sky blue and cream stripes, wide sleeves and a boat neckline. Customize the colors, fit and sleeve length with the included sizing guide.",
+    "includes": [
+      "25-page digital PDF pattern",
+      "Step-by-step instructions in English, Spanish and Italian",
+      "Materials, stitch abbreviations and diagrams",
+      "Custom sizing guide and two sleeve length options",
+      "Interactive row tracker"
+    ],
+    "es": {
+      "shortName": "Jersey Brisa a crochet",
+      "displayTitle": "Patrón de jersey Brisa a crochet",
+      "subtitle": "Mangas anchas y escote barco",
+      "category": "Ropa",
+      "imageAlt": "Jersey de crochet con rayas azul cielo y crema, mangas anchas y escote barco",
+      "description": "Teje el jersey Brisa a crochet con rayas azul cielo y blanco crema, mangas anchas y escote barco. Personaliza los colores, la talla y el largo de las mangas con la guía de medidas incluida.",
+      "includes": [
+        "Patrón digital PDF de 25 páginas",
+        "Instrucciones paso a paso en español, inglés e italiano",
+        "Materiales, abreviaturas y diagramas",
+        "Guía para adaptar las medidas y dos largos de manga",
+        "Contador de filas interactivo"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/top"
+  },
+  {
     "slug": "cross",
     "name": "Crochet Cross Ornament PDF Pattern English + Spanish + Italian",
     "shortName": "Crochet Cross Ornament",
@@ -192,6 +229,7 @@
   },
   {
     "slug": "benny",
+    "featuredOrder": 6,
     "name": "Santa Hat Crochet Pattern PDF with Ribbed Brim and Pom (English + Spanish)",
     "shortName": "Santa Hat",
     "subtitle": "Ribbed brim and crochet pom",
