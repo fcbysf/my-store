@@ -1,5 +1,47 @@
 [
   {
+    "slug": "nativity-lace",
+    "name": "Crochet Nativity Scene Pattern PDF Mary Joseph and Baby Jesus Christmas Lace",
+    "shortName": "Lace Nativity Scene",
+    "displayTitle": "Crochet Nativity Scene Pattern - Mary, Joseph and Baby Jesus",
+    "subtitle": "Ivory and gold lace nativity decoration",
+    "category": "Nativity",
+    "price": 3.99,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/nativity-lace.webp",
+    "imageAlt": "Crochet nativity scene with Mary, Joseph, Baby Jesus and an eight-point golden star",
+    "description": "Create a delicate crochet Nativity scene featuring Mary, Joseph and Baby Jesus beneath an elegant eight-point golden star. The ivory and gold lace design is perfect for Christmas home decor, framed artwork and meaningful handmade gifts.",
+    "includes": [
+      "21-page digital crochet PDF",
+      "Step-by-step instructions in English and Spanish",
+      "Detailed crochet diagrams",
+      "Materials and stitch abbreviations",
+      "Printable full-size template",
+      "Interactive progress checklist",
+      "Assembly and finishing guide"
+    ],
+    "es": {
+      "shortName": "Nacimiento de encaje",
+      "displayTitle": "Patron de nacimiento a crochet - Maria, Jose y el Nino Jesus",
+      "subtitle": "Decoracion de nacimiento en marfil y dorado",
+      "category": "Belen",
+      "level": "Intermedio",
+      "imageAlt": "Nacimiento de crochet con Maria, Jose, el Nino Jesus y una estrella dorada de ocho puntas",
+      "description": "Crea tu propio belen de crochet con Maria, Jose y el Nino Jesus bajo una preciosa estrella dorada de ocho puntas. Su delicado diseno de encaje en marfil y dorado es ideal para decorar, enmarcar o regalar.",
+      "includes": [
+        "Patron digital PDF de 21 paginas",
+        "Instrucciones paso a paso en espanol e ingles",
+        "Diagramas detallados de crochet",
+        "Materiales y abreviaturas",
+        "Plantilla de tamano real para imprimir",
+        "Lista de progreso interactiva",
+        "Guia de montaje y acabados"
+      ]
+    },
+    "productUrl": "https://whop.com/crochet-art-60be/crochet-nativity-scene-pattern-pdf-mary-joseph-and-baby-jesus-christmas-lace-dec"
+  },
+  {
     "slug": "top",
     "featuredOrder": 7,
     "name": "Brisa Striped Crochet Sweater Pattern PDF with Wide Sleeves ES EN IT",

@@ -1,8 +1,13 @@
 function isProductPage(value) {
   try {
     const url = new URL(value)
-    return url.origin === 'https://crochetmaker.pocketsflow.com' &&
-      /^\/[a-z0-9-]+\/?$/i.test(url.pathname) && !/^\/checkout\/?$/i.test(url.pathname)
+    if (url.origin === 'https://crochetmaker.pocketsflow.com') {
+      return /^\/[a-z0-9-]+\/?$/i.test(url.pathname) && !/^\/checkout\/?$/i.test(url.pathname)
+    }
+    if (url.origin === 'https://whop.com') {
+      return /^\/[^?#]+\/?$/i.test(url.pathname)
+    }
+    return false
   } catch {
     return false
   }
