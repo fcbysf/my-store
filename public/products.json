@@ -1,5 +1,42 @@
 [
   {
+    "slug": "hug",
+    "featuredOrder": 3,
+    "name": "Hugging Couple Crochet Keychain Pattern PDF with Mini Heart Amigurumi ES EN IT",
+    "shortName": "Hugging Couple Keychain",
+    "displayTitle": "Hugging Couple Crochet Keychain Pattern",
+    "subtitle": "Two mini amigurumi figures and a heart",
+    "category": "Amigurumi",
+    "price": 3.99,
+    "languages": ["English", "Spanish", "Italian"],
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1798234127289_6abaaf1e_53d2bd129d69772a.png",
+    "imageAlt": "Two small crochet figures hugging with a mini crochet heart",
+    "description": "Crochet two tiny amigurumi figures sharing a hug, with a bonus mini heart pattern. Each figure is approximately 6 cm tall. A charming project for Valentine's Day, anniversaries or handmade gifts.",
+    "includes": [
+      "25-page digital PDF pattern",
+      "Step-by-step instructions in English, Spanish and Italian",
+      "Detailed illustrations, diagrams, materials and stitch abbreviations",
+      "Flexible arms and complete assembly guide",
+      "Interactive round tracker and bonus mini heart pattern"
+    ],
+    "es": {
+      "shortName": "Llavero de pareja abrazándose",
+      "displayTitle": "Patrón de llavero de pareja abrazándose a crochet",
+      "subtitle": "Dos mini amigurumis y un corazón",
+      "category": "Amigurumi",
+      "imageAlt": "Dos figuras pequeñas de crochet abrazándose con un corazón tejido",
+      "description": "Teje dos pequeños amigurumis abrazándose con un patrón adicional de corazón. Cada figura mide aproximadamente 6 cm. Ideal para San Valentín, aniversarios y regalos hechos a mano.",
+      "includes": [
+        "Patrón digital PDF de 25 páginas",
+        "Instrucciones paso a paso en español, inglés e italiano",
+        "Ilustraciones, diagramas, materiales y abreviaturas",
+        "Brazos flexibles y guía completa de montaje",
+        "Contador interactivo de vueltas y patrón adicional de corazón"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/hug"
+  },
+  {
     "slug": "nativity-lace",
     "name": "Crochet Nativity Scene Pattern PDF Mary Joseph and Baby Jesus Christmas Lace",
     "shortName": "Lace Nativity Scene",
@@ -43,7 +80,7 @@
   },
   {
     "slug": "top",
-    "featuredOrder": 7,
+    "featuredOrder": 4,
     "name": "Brisa Striped Crochet Sweater Pattern PDF with Wide Sleeves ES EN IT",
     "shortName": "Brisa Striped Sweater",
     "displayTitle": "Brisa Striped Crochet Sweater Pattern",
@@ -271,7 +308,6 @@
   },
   {
     "slug": "benny",
-    "featuredOrder": 6,
     "name": "Santa Hat Crochet Pattern PDF with Ribbed Brim and Pom (English + Spanish)",
     "shortName": "Santa Hat",
     "subtitle": "Ribbed brim and crochet pom",
@@ -413,7 +449,6 @@
   },
   {
     "slug": "3gnomes",
-    "featuredOrder": 5,
     "name": "Christmas Gnomes Crochet Pattern PDF 3 Designs in English French and Spanish",
     "shortName": "Christmas Gnomes",
     "subtitle": "Three festive amigurumi designs",
@@ -673,7 +708,7 @@
     "subtitle": "Mary, Joseph & Baby Jesus",
     "imageSrcSet": "/images/patterns/holy-family-0-400.webp 300w, /images/patterns/holy-family-0-800.webp 600w, /images/patterns/holy-family-0-1200.webp 900w",
     "displayTitle": "Nativity Set Crochet Pattern — English + Spanish",
-    "featuredOrder": 2,
+    "featuredOrder": 1,
     "featuredImagePosition": "50% 38%"
   },
   {
@@ -723,7 +758,7 @@
       "imageAlt": "Figuras de belén de crochet alrededor de un establo de madera",
       "displayTitle": "Colección de patrones de belén — Inglés + Español"
     },
-    "featuredOrder": 3,
+    "featuredOrder": 2,
     "shortName": "Nativity Collection",
     "featuredImagePosition": "50% 32%",
     "salesCount": 4,
@@ -821,7 +856,6 @@
     "subtitle": "Hanging Christmas tree ornament",
     "imageSrcSet": "/images/patterns/treespiral-0-400.webp 300w, /images/patterns/treespiral-0-800.webp 600w, /images/patterns/treespiral-0-1200.webp 896w",
     "displayTitle": "Golden Spiral Tree Crochet Pattern — English + Spanish",
-    "featuredOrder": 4,
     "featuredImagePosition": "50% 55%"
   },
   {
