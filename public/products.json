@@ -1,5 +1,47 @@
 [
   {
+    "slug": "catlove",
+    "name": "Misu Cat and Heart Keychain Crochet Pattern PDF English + Spanish",
+    "shortName": "Cat and Heart Keychain",
+    "displayTitle": "Misu Cat and Heart Keychain Crochet Pattern",
+    "subtitle": "Two tiny charms on one key ring",
+    "category": "Amigurumi",
+    "price": 2.5,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/catlove.png",
+    "imageAlt": "Crochet cat and heart keychain with a white cat, red bow and crochet heart",
+    "description": "Create an adorable cat and heart keychain with this crochet PDF pattern. Two tiny charms share one key ring: a little white cat with a red bow and a lovely crochet heart. Perfect for Valentine's Day, anniversaries, romantic gifts and handmade accessories.",
+    "includes": [
+      "16-page digital crochet PDF",
+      "Step-by-step instructions in English and Spanish using US terms",
+      "Detailed photos for every step",
+      "Materials, stitch abbreviations and magic ring tutorial",
+      "Cat worked in one piece and heart worked in a single magic ring",
+      "Bow and key ring assembly guide",
+      "Progress checklist"
+    ],
+    "es": {
+      "shortName": "Llavero de gatito y corazon",
+      "displayTitle": "Patron de llavero Misu: gatito y corazon",
+      "subtitle": "Dos colgantes en una sola anilla",
+      "category": "Amigurumi",
+      "level": "Intermedio",
+      "imageAlt": "Llavero de crochet con un gatito blanco, un lazo rojo y un corazon tejido",
+      "description": "Teje tu propio llavero de gatito y corazon con este adorable patron de crochet. Dos pequenos colgantes unidos en una sola anilla: un gatito blanco con lazo rojo y un precioso corazon tejido. Ideal para San Valentin, aniversarios y regalos romanticos.",
+      "includes": [
+        "PDF digital de 16 paginas",
+        "Instrucciones paso a paso en espanol e ingles con terminologia US",
+        "Fotos detalladas de cada paso",
+        "Materiales, abreviaturas y guia del anillo magico",
+        "Gatito tejido de una pieza y corazon en un anillo magico",
+        "Guia de montaje del lazo y las anillas",
+        "Lista de progreso"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/catlove"
+  },
+  {
     "slug": "hug",
     "featuredOrder": 3,
     "name": "Hugging Couple Crochet Keychain Pattern PDF with Mini Heart Amigurumi ES EN IT",
