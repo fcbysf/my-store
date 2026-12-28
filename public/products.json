@@ -1,5 +1,50 @@
 [
   {
+    "slug": "flower",
+    "featuredOrder": 5,
+    "name": "Flora Flower with a Hidden Heart Crochet Pattern PDF",
+    "shortName": "Flower with Hidden Heart",
+    "displayTitle": "Flora: Flower with a Hidden Heart Crochet Pattern",
+    "subtitle": "An opening flower with a surprise heart",
+    "category": "Gifts",
+    "price": 3.5,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/flower.png",
+    "imageAlt": "Crochet flower with eight wired petals opening to reveal a fuchsia heart",
+    "description": "Create a charming flower with a hidden heart using this crochet PDF pattern. The eight-petal wired flower opens and closes to reveal a fuchsia crochet heart, making a thoughtful gift for Valentine's Day, Mother's Day, anniversaries or any special occasion.",
+    "includes": [
+      "20-page digital crochet PDF",
+      "Step-by-step instructions in English and Spanish",
+      "Detailed photos and diagrams",
+      "Materials and stitch abbreviations",
+      "Wired petals that open and close",
+      "Assembly guide for the heart, petals, leaf and stem",
+      "Interactive progress checklist",
+      "FREE Cat and Heart Keychain bonus pattern"
+    ],
+    "es": {
+      "shortName": "Flor con corazon sorpresa",
+      "displayTitle": "Flora: Patron de flor con corazon sorpresa",
+      "subtitle": "Una flor que se abre para revelar un corazon",
+      "category": "Regalos",
+      "level": "Intermedio",
+      "imageAlt": "Flor de crochet con ocho petalos de alambre que revela un corazon fucsia",
+      "description": "Teje tu propia flor con corazon sorpresa con este encantador patron de crochet. La flor de ocho petalos se abre y se cierra para esconder un precioso corazon fucsia, perfecta para San Valentin, el Dia de la Madre, aniversarios y regalos especiales.",
+      "includes": [
+        "PDF digital de 20 paginas",
+        "Instrucciones paso a paso en espanol e ingles",
+        "Fotos y diagramas detallados",
+        "Materiales y abreviaturas",
+        "Petalos con alambre para abrir y cerrar la flor",
+        "Guia de montaje del corazon, petalos, hoja y tallo",
+        "Lista de progreso interactiva",
+        "Patron adicional GRATIS de llavero de gatito y corazon"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/flower"
+  },
+  {
     "slug": "catlove",
     "name": "Misu Cat and Heart Keychain Crochet Pattern PDF English + Spanish",
     "shortName": "Cat and Heart Keychain",
