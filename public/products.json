@@ -1,5 +1,43 @@
 [
   {
+    "slug": "4animals",
+    "name": "Four Heart-Hugging Animals Crochet Pattern PDF with Bonus Hugging Couple Keychain",
+    "shortName": "Heart-Hugging Animals",
+    "displayTitle": "Four Heart-Hugging Animals Crochet Pattern",
+    "subtitle": "Kitten, bunny, puppy and teddy",
+    "category": "Amigurumi",
+    "price": 4.99,
+    "languages": ["English", "Spanish"],
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1798506216867_265faf7f_f42cdfc9da9e6423.png",
+    "imageAlt": "Four crocheted animals, a kitten, bunny, puppy and teddy, each hugging a heart",
+    "description": "Crochet four heart-hugging amigurumi animals: a striped kitten, long-eared bunny, floppy-eared puppy and round-muzzled teddy. The pattern includes a bonus Hugging Couple Keychain design. Make them as Valentine's Day gifts, anniversary keepsakes or handmade decorations.",
+    "includes": [
+      "28-page digital PDF pattern in English and Spanish",
+      "Four animal designs with step-by-step photos",
+      "Materials, stitch abbreviations and invisible decrease guide",
+      "Face embroidery, ear placement, heart and arm assembly guide",
+      "Optional hanging loop and progress checklist",
+      "Bonus Hugging Couple Keychain pattern"
+    ],
+    "es": {
+      "shortName": "Cuatro animales con corazón",
+      "displayTitle": "Patrón de cuatro amigurumis con corazón",
+      "subtitle": "Gatito, conejito, perrito y osito",
+      "category": "Amigurumi",
+      "imageAlt": "Cuatro animales de crochet, un gatito, conejito, perrito y osito, abrazando corazones",
+      "description": "Teje cuatro amigurumis abrazados a un corazón: un gatito de rayas, un conejito de orejas largas, un perrito de orejas caídas y un osito de hocico redondo. Incluye un patrón adicional de llavero de pareja abrazándose.",
+      "includes": [
+        "Patrón digital PDF de 28 páginas en español e inglés",
+        "Cuatro modelos con fotos detalladas paso a paso",
+        "Materiales, abreviaturas y guía de disminución invisible",
+        "Guía de bordado de la cara, colocación de orejas y montaje",
+        "Presilla opcional y lista de progreso",
+        "Patrón adicional de llavero de pareja abrazándose"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/4animals"
+  },
+  {
     "slug": "flower",
     "featuredOrder": 5,
     "name": "Flora Flower with a Hidden Heart Crochet Pattern PDF",
