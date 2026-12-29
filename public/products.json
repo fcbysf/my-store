@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2couples",
+    "name": "2 Patrones de Parejas a Crochet | 2 Couple Crochet Patterns EN ES PDF",
+    "shortName": "2 Crochet Couple Patterns",
+    "displayTitle": "2 Crochet Couple Patterns Bundle",
+    "subtitle": "Abrazo and Latido amigurumi designs",
+    "category": "Amigurumi",
+    "price": 4,
+    "languages": ["English", "Spanish"],
+    "image": "https://crochetmaker.pocketsflow.com/cdn-img/w1280/1798567478116_9b5328b2_69a86996fb6bf529.png",
+    "imageAlt": "Two crochet couple designs from the Abrazo and Latido pattern bundle",
+    "description": "Make two romantic crochet couple designs with this amigurumi pattern bundle. Abrazo is a hugging couple keychain with a miniature heart charm; Latido is a couple holding a red heart. Ideal for Valentine's Day, anniversaries and handmade gifts.",
+    "includes": [
+      "2 digital PDF patterns with 45 pages in total",
+      "Step-by-step instructions in English and Spanish",
+      "Additional Italian version for Abrazo",
+      "Photos, illustrations, materials and stitch abbreviations",
+      "Assembly and finishing instructions",
+      "Interactive progress trackers and bonus miniature heart pattern"
+    ],
+    "es": {
+      "shortName": "2 patrones de parejas a crochet",
+      "displayTitle": "Pack de 2 patrones de parejas a crochet",
+      "subtitle": "Diseños amigurumi Abrazo y Latido",
+      "category": "Amigurumi",
+      "imageAlt": "Dos diseños de parejas a crochet del pack Abrazo y Latido",
+      "description": "Teje dos diseños de parejas enamoradas con este pack de patrones amigurumi. Abrazo es un llavero de dos figuras abrazadas con un pequeño corazón; Latido es una pareja sosteniendo un corazón rojo. Ideal para San Valentín, aniversarios y regalos hechos a mano.",
+      "includes": [
+        "2 patrones digitales PDF con 45 páginas en total",
+        "Instrucciones paso a paso en español e inglés",
+        "Versión adicional en italiano para Abrazo",
+        "Fotografías, ilustraciones, materiales y abreviaturas",
+        "Guía de montaje y acabados",
+        "Controles de progreso interactivos y patrón extra de corazón en miniatura"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/2couples"
+  },
+  {
     "slug": "4animals",
     "name": "Four Heart-Hugging Animals Crochet Pattern PDF with Bonus Hugging Couple Keychain",
     "shortName": "Heart-Hugging Animals",
