@@ -1,5 +1,46 @@
 [
   {
+    "slug": "lovebundle",
+    "featuredOrder": 6,
+    "name": "10 Valentine Crochet Patterns PDF Bundle English + Spanish",
+    "shortName": "Valentine Crochet Bundle",
+    "displayTitle": "10 Valentine Crochet Patterns Bundle",
+    "subtitle": "Romantic amigurumi, keychains and heart designs",
+    "category": "Gifts",
+    "price": 9.99,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/lovebundle.png",
+    "imageAlt": "Valentine crochet pattern bundle with romantic heart, flower, animal and keychain designs",
+    "description": "Create something special with 10 adorable Valentine crochet designs, including romantic keychains, heart-hugging animals, a surprise flower and charming handmade decorations. Perfect for Valentine's Day, anniversaries and personalized gifts.",
+    "includes": [
+      "7 digital PDF files with 149 pages total",
+      "10 crochet designs",
+      "Step-by-step instructions in English and Spanish",
+      "Helpful photos and illustrations",
+      "Materials, abbreviations and assembly guides",
+      "Interactive progress trackers"
+    ],
+    "es": {
+      "shortName": "Coleccion de crochet de San Valentin",
+      "displayTitle": "Coleccion de 10 patrones de crochet de San Valentin",
+      "subtitle": "Amigurumis, llaveros y corazones romanticos",
+      "category": "Regalos",
+      "level": "Intermedio",
+      "imageAlt": "Coleccion de patrones de crochet de San Valentin con corazones, flores, animales y llaveros",
+      "description": "Teje 10 preciosos disenos de crochet llenos de amor: llaveros romanticos, animalitos abrazando corazones, una flor sorpresa y decoraciones hechas a mano. Perfectos para San Valentin, aniversarios y regalos personalizados.",
+      "includes": [
+        "7 archivos PDF digitales con 149 paginas en total",
+        "10 disenos de crochet",
+        "Instrucciones paso a paso en espanol e ingles",
+        "Fotos e ilustraciones explicativas",
+        "Materiales, abreviaturas y guias de montaje",
+        "Seguimiento interactivo del progreso"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/lovebundle"
+  },
+  {
     "slug": "kittychains",
     "name": "Lazo Cat and Heart Bag Charm Crochet Pattern PDF with Bonus Keychain Pattern",
     "shortName": "Cat and Heart Bag Charm",
@@ -281,7 +322,6 @@
   },
   {
     "slug": "top",
-    "featuredOrder": 4,
     "name": "Brisa Striped Crochet Sweater Pattern PDF with Wide Sleeves ES EN IT",
     "shortName": "Brisa Striped Sweater",
     "displayTitle": "Brisa Striped Crochet Sweater Pattern",
