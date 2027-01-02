@@ -1,5 +1,47 @@
 [
   {
+    "slug": "heartwing",
+    "name": "Winged Heart Crochet Pattern PDF English + Spanish",
+    "shortName": "Winged Heart",
+    "displayTitle": "Winged Heart Crochet Pattern",
+    "subtitle": "Romantic heart with angel wings",
+    "category": "Gifts",
+    "price": 2.5,
+    "languages": ["English", "Spanish"],
+    "level": "Intermediate",
+    "image": "/images/patterns/heartwing.png",
+    "imageAlt": "Cherry-red crochet heart with delicate white angel wings, a bow and floral stem",
+    "description": "Create a beautiful winged heart with this romantic crochet pattern. It features a cherry-red heart, delicate white angel wings, a decorative bow and a floral stem, perfect for Valentine's Day, anniversaries, crochet bouquets and meaningful handmade gifts.",
+    "includes": [
+      "20-page digital crochet PDF",
+      "Step-by-step instructions in English and Spanish",
+      "Helpful instructional photos",
+      "Materials and stitch abbreviations",
+      "Heart and angel wings patterns",
+      "Floral stem and decorative bow assembly",
+      "Interactive progress checklist"
+    ],
+    "es": {
+      "shortName": "Corazon con alas",
+      "displayTitle": "Patron de corazon con alas a crochet",
+      "subtitle": "Corazon romantico con alas de angel",
+      "category": "Regalos",
+      "level": "Intermedio",
+      "imageAlt": "Corazon rojo de crochet con alas blancas, lazo y tallo floral",
+      "description": "Crea tu propio corazon con alas a crochet con este precioso patron inspirado en el amor. Incluye un corazon rojo, delicadas alas blancas, un lazo decorativo y un tallo floral, perfecto para San Valentin, aniversarios y regalos hechos a mano.",
+      "includes": [
+        "PDF digital de 20 paginas",
+        "Instrucciones paso a paso en espanol e ingles",
+        "Fotografias ilustrativas",
+        "Materiales y abreviaturas",
+        "Patrones del corazon y las alas",
+        "Montaje del tallo y lazo decorativo",
+        "Seguimiento interactivo del progreso"
+      ]
+    },
+    "productUrl": "https://crochetmaker.pocketsflow.com/heartwing"
+  },
+  {
     "slug": "lovebundle",
     "featuredOrder": 6,
     "name": "10 Valentine Crochet Patterns PDF Bundle English + Spanish",
